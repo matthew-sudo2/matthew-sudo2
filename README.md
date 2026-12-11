@@ -58,7 +58,7 @@ Machine Learning Intern specializing in **Research Engineering**. I bridge the g
 
 ### `$ ls -la ./experience`
 
-**AI/ML Lead — AWS Learning Club (Legarda)** | *2026 – Present*
+**AI/ML Lead — AWS Learning Club (Legarda)** | *February 2026 – September 2026*
 * Designed technical curricula for Deep Learning and LLM orchestration (RAG/Agents).
 * Guided teams from `scikit-learn` prototypes to production `PyTorch` deployments.
 * Standardized modular ML pipelines for club-wide AI initiatives.
