@@ -2,12 +2,14 @@
   <img src="assets/moe-router.svg" alt="A Mixture-of-Experts layer sending a prompt and its paraphrase to different experts" width="100%">
 </p>
 
-<p align="center">
-  <b>Matthew John T. Bote</b> · CS (Machine Learning), National University Philippines<br>
-  ML Researcher Intern @ Food Systems Collective · Research Head, NU PyTorch Labs
-</p>
+<h1 align="center">Matthew John T. Bote</h1>
 
-I work on LLM architectures, mostly by reproducing papers and running experiments on small models.
+<h3 align="center">
+  CS (Machine Learning), National University Philippines<br>
+  ML Researcher Intern @ Food Systems Collective · Research Head, NU PyTorch Labs
+</h3>
+
+I study LLM architectures, mostly by reproducing papers and running experiments on small models.
 
 ## Inside a modern block
 
@@ -19,9 +21,9 @@ I work on LLM architectures, mostly by reproducing papers and running experiment
 
 <table>
 <tr>
-<td width="33%" valign="top"><b>Sparse architectures</b><br>How Mixture-of-Experts routers choose, and how stable those choices are.</td>
-<td width="33%" valign="top"><b>Weight-space methods</b><br>Changing model behavior by editing parameters directly.</td>
-<td width="33%" valign="top"><b>Retrieval</b><br>When graph and hybrid retrieval improve on dense search.</td>
+<td width="33%" valign="top"><b>LLM architectures</b><br>Mixture-of-Experts and modern transformer layers.</td>
+<td width="33%" valign="top"><b>AI alignment and safety</b><br>A growing interest.</td>
+<td width="33%" valign="top"><b>Inference and training engines</b><br>What I want to explore next.</td>
 </tr>
 </table>
 
