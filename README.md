@@ -2,7 +2,7 @@
   <img src="assets/moe-router.svg" alt="A Mixture-of-Experts layer sending a prompt and its paraphrase to different experts" width="100%">
 </p>
 
-<h1 align="center">Matthew John T. Bote</h1>
+<h1 align="center">Hi, I'm Matt !</h1>
 
 <h3 align="center">
   CS (Machine Learning), National University Philippines<br>
